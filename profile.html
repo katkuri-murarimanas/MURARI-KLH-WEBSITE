@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+   <a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="courses.html">Courses</a>
+<a href="campus.html">Campus</a>
+<a href="placement.html">Placements</a>
+<a href="contact.html">Contact</a>
+<a href="profile.html">Profile</a>
+<button id="themeToggle">DARK MODE🌙</button>
+</nav>
+
+<section class="profile-container">
+
+  <!-- LEFT SIDE (IMAGE) -->
+  <div class="profile-left">
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="profile">
+  </div>
+
+  <!-- RIGHT SIDE (INFO) -->
+  <div class="profile-right">
+
+    <h2 class="profile-title">My Profile</h2>
+
+    <h3 id="name"></h3>
+    <p id="email"></p>
+
+    <div class="info-box">
+      <p id="course"></p>
+      <p id="year"></p>
+      <p id="dept"></p>
+    </div>
+
+    <button onclick="logout()" class="logout-btn">Logout</button>
+
+  </div>
+
+</section>
+
+<footer>© 2026 KLH University</footer>
+
+<script src="profile.js"></script>
+
+</body>
+</html>
